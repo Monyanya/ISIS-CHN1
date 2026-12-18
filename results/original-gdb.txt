@@ -1,0 +1,8 @@
+Breakpoint 1 at 0x58d7: file /src/src/chain_main.cpp, line 74.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Breakpoint 1, main (argc=4, argv=0x7ffd042ad748) at /src/src/chain_main.cpp:74
+74	    if (cfg.help) {
+$1 = 1024
+$2 = 4

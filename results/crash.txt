@@ -1,0 +1,8 @@
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+2026-12-15T13:14:56.088+0000 [WARN] --crash-test: intentional crash for gdb/core demo
+
+Program received signal SIGSEGV, Segmentation fault.
+0x0000579d07795358 in comm_poc::crash_for_demo () at /src/src/crash_test.cpp:12
+12	    *null_pointer = 42;
+Saved corefile core

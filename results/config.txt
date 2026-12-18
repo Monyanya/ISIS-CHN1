@@ -1,0 +1,6 @@
+original.conf exit=0 ./chain_poc --config FILE --iface IFACE --chain-role 1|2|3 --peer-dir DIR [--cpu N] [--duration-s N] [--out-dir DIR]
+custom.conf exit=0 ./chain_poc --config FILE --iface IFACE --chain-role 1|2|3 --peer-dir DIR [--cpu N] [--duration-s N] [--out-dir DIR]
+invalid.conf exit=2 chain_poc: invalid.conf:1: payload_size: value 1401 outside [1, 1400]
+missing_eq.conf exit=2 chain_poc: missing_eq.conf:1: expected key=value
+unknown.conf exit=2 chain_poc: unknown.conf:1: unknown config key: 'unexpected_key'
+absent.conf exit=2 chain_poc: cannot open config file: absent.conf

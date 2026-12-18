@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+build*/
+chain_out/
+chn1_raw/config/
+pc[123].mac
+chain.conf
+core
+core.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

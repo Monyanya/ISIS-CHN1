@@ -1,0 +1,8 @@
+1/5 Test #1: help .............................   Passed    0.00 sec
+2/5 Test #2: config_example ...................   Passed    0.00 sec
+3/5 Test #3: config_missing ...................   Passed    0.00 sec
+4/5 Test #4: histogram_help ...................   Passed    0.00 sec
+5: config_fuzz PASS seed=42 runs=10000 accepted=5000 rejected=5000
+5/5 Test #5: config_fuzz ......................   Passed    1.98 sec
+100% tests passed, 0 tests failed out of 5
+Total Test time (real) =   1.99 sec
